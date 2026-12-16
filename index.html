@@ -13,7 +13,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Patham Classum">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
@@ -22,6 +23,8 @@ html,body{width:100%;height:100%;overflow:hidden;background:#111;font-family:sys
 .screen{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,10,20,.72);z-index:10;padding:12px}
 .screen.show{display:flex}
 .card{background:#1d1f2b;border:3px solid #f5c518;border-radius:14px;max-width:580px;width:100%;padding:18px 22px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.6);max-height:94vh;overflow:auto}
+#logoImg{display:block;width:auto;height:min(34vh,230px);margin:-6px auto 2px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 h1{font-size:36px;letter-spacing:2px;color:#f5c518;text-shadow:3px 3px 0 #000;line-height:1.05}
 h2{font-size:24px;color:#f5c518;margin-bottom:4px}
 h2.bad{color:#ff5252;font-size:28px}
@@ -116,7 +119,8 @@ table.calc tr.total td{color:#f5c518;font-size:18px;border-bottom:none}
 <div id="toast"></div>
 
 <div class="screen show" id="sTitle"><div class="card">
-  <h1>PATHAM CLASSUM GUSTHIYUM</h1>
+  <img id="logoImg" src="logo-512.webp" width="512" height="512" alt="Patham Classum Gusthiyum logo" decoding="async">
+  <h1 class="srOnly">PATHAM CLASSUM GUSTHIYUM</h1>
   <div class="sub">Auto Rickshaw Run · 10 stages across Thrissur</div>
   <div class="stats">
     <div class="stat"><b id="tLife">0</b><span>Educational points total</span></div>
